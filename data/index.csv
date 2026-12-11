@@ -1,0 +1,16 @@
+panel,plotted_quantity,replicate_unit,n,statistics,notebook,source_data
+Fig 1H,Collagen IV turnover rate in adult organs (%/week),animal,4 per organ,none,notebooks/Fig1H_adult_organ_turnover.ipynb,data/Fig1/Fig1H.csv
+Fig 2C,BM turnover rate in E13 salivary gland regions (%/h),gland,"9, 5, 9, 9",Tukey HSD,notebooks/Fig2C_salivary_gland_regions.ipynb,data/Fig2/Fig2C.csv; data/calibration/single_dye_controls.csv
+Fig 2E,BM turnover rate in E13 lung bud and duct (%/h),explant,"10, 10",Tukey HSD,notebooks/Fig2E-G_lung_kidney.ipynb,data/Fig2/Fig2E.csv; data/calibration/single_dye_controls.csv
+Fig 2G,BM turnover rate in E13 kidney bud and duct (%/h),explant,"7, 7",Tukey HSD,notebooks/Fig2E-G_lung_kidney.ipynb,data/Fig2/Fig2G.csv; data/calibration/single_dye_controls.csv
+Fig 2I,Salivary gland bud BM turnover rate from E12 to E15 (%/h),gland,"8, 9, 9, 11, 3",Tukey HSD,notebooks/Fig2I_developmental_stages.ipynb,data/Fig2/Fig2I.csv; data/calibration/single_dye_controls.csv
+Fig 3B,Bud BM turnover rate under BLEB and BB-94 (%/h),gland,10 per treatment,Tukey HSD,notebooks/Fig3B_turnover_treatments.ipynb,data/Fig3/Fig3B.csv; data/calibration/single_dye_controls.csv
+Fig 3C,Old and new COL4A2 fold change over DMSO,gland,"10, 10, 10, 10",Tukey HSD on log2 fold change,notebooks/Fig3C_old_new_collagen.ipynb,data/Fig3/Fig3C.csv; data/calibration/single_dye_controls.csv
+Fig 3E,BM length breached (%),gland,"8, 8, 8, 9",none,notebooks/Fig3E-F_basement_membrane_breaches.ipynb,data/Fig3/Fig3E-F.csv
+Fig 3F,Buds with at least one breach (%),gland,"8, 8, 8, 9",none,notebooks/Fig3E-F_basement_membrane_breaches.ipynb,data/Fig3/Fig3E-F.csv
+Fig 4D,COL4A2-HaloTag cleaved (%),lane set,4 per treatment,"paired t-test vs DMSO, Holm-corrected",notebooks/Fig4D_percent_cleaved.ipynb,data/Fig4/Fig4D.csv
+Fig 4H,Pulse signal remaining after blebbistatin washout,gland,"17, 16",none,notebooks/Fig4H_sequential_washout.ipynb,data/Fig4/Fig4H.csv
+Fig S1E,Body weight of wild-type and Col4a2-HT mice (g),mouse,"10, 7",Student's t-test,notebooks/FigS1E_body_weight.ipynb,data/FigS1/FigS1E.csv
+Fig S4C,HaloTag saturation after AF488 pulse (%),ROI,"20, 10, 10, 10",none,notebooks/FigS4C-F_pulse_saturation.ipynb,data/FigS4/FigS4C.csv
+Fig S4F,HaloTag saturation after AF488 pulse with BB-94 (%),ROI,"10, 7, 8, 8",none,notebooks/FigS4C-F_pulse_saturation.ipynb,data/FigS4/FigS4F.csv
+Fig S5B,Collagen IV intensity at the bud BM during BB-94 treatment (fold of 0 h),gland,"4, 4, 4, 4, 4, 3",Tukey HSD vs 0 h,notebooks/FigS5B_BB94_time_course.ipynb,data/FigS5/FigS5B.csv

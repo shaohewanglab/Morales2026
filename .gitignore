@@ -1,0 +1,18 @@
+# generated output
+figures/
+
+# internal working files, not part of the public repository
+_internal/
+PROGRESS.md
+.claude/
+
+# Python and OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# editor settings
+.vscode/
+.idea/
